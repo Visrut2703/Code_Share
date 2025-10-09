@@ -133,9 +133,8 @@ Contributions are what make the open source community such an amazing place to b
 <!-- CONTACT -->
 ## Contact
 
-Yash Savani - [@Yash Savani](https://www.linkedin.com/in/yash-savani-43b80b229/) - yashsavani004@gmail.com
+Visrut Lukhi - [@Yash Savani](https://www.linkedin.com/in/visrut-lukhi-881075225/) - visrutlukhi9722@gmail.com
 
-Project Link: [https://github.com/yr004-yash/Code_Share](https://github.com/yr004-yash/Code_Share)
 
 
 
