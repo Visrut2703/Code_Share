@@ -133,7 +133,7 @@ Contributions are what make the open source community such an amazing place to b
 <!-- CONTACT -->
 ## Contact
 
-Visrut Lukhi - [@Yash Savani](https://www.linkedin.com/in/visrut-lukhi-881075225/) - visrutlukhi9722@gmail.com
+Visrut Lukhi - [@Visrut_Lukhi](https://www.linkedin.com/in/visrut-lukhi-881075225/) - visrutlukhi9722@gmail.com
 
 
 
